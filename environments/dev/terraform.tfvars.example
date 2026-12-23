@@ -1,0 +1,3 @@
+workload    = "app"
+environment = "dev"
+location    = "eastus2"
